@@ -1,0 +1,23 @@
+# 비밀정보 / 환경설정 (커밋 금지)
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+service_role*.txt
+
+# 로컬 산출물 / 테스트 파일
+*.xlsx
+주간보고_*.xlsx
+
+# 의존성 / 빌드 (현재는 없지만 대비)
+node_modules/
+dist/
+build/
+
+# 에디터 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
